@@ -1,0 +1,185 @@
+{
+  "llvip": {
+    "counts": {
+      "train": 9123,
+      "val": 2902,
+      "test": 3463
+    },
+    "seed": 42,
+    "grouping": "first two filename characters; heuristic, not independently verified scene IDs",
+    "archive_sha256": "b3b55475c093ac54663c467859eb31a82b840b53a7196ad1887cb547e4518b45",
+    "scope": "Archive CRC verified; local SHA256 is a fingerprint, not an official published checksum."
+  },
+  "flir": {
+    "scope": "Real FLIR audit; thermal-only person/car baseline; official train/val preserved. Other classes excluded, not a full FLIR benchmark. RGB/IR not assumed registered.",
+    "splits": {
+      "images_rgb_train": {
+        "images": 10318,
+        "boxes": 169174,
+        "class_counts": {
+          "sign": 29531,
+          "light": 18640,
+          "car": 71281,
+          "hydrant": 990,
+          "person": 35007,
+          "bike": 7560,
+          "bus": 1879,
+          "motor": 1837,
+          "truck": 1251,
+          "other vehicle": 698,
+          "stroller": 38,
+          "train": 9,
+          "skateboard": 412,
+          "scooter": 41
+        },
+        "dimensions": {
+          "1800x1600": 5015,
+          "1280x1024": 1378,
+          "2048x1536": 1886,
+          "720x480": 47,
+          "1224x1024": 1992
+        },
+        "crowd": 0
+      },
+      "images_rgb_val": {
+        "images": 1085,
+        "boxes": 16909,
+        "class_counts": {
+          "sign": 3581,
+          "car": 7285,
+          "hydrant": 126,
+          "person": 3223,
+          "bus": 183,
+          "other vehicle": 40,
+          "motor": 77,
+          "truck": 47,
+          "light": 2143,
+          "bike": 193,
+          "skateboard": 4,
+          "stroller": 7
+        },
+        "dimensions": {
+          "1800x1600": 879,
+          "1280x1024": 23,
+          "1224x1024": 183
+        },
+        "crowd": 0
+      },
+      "images_thermal_train": {
+        "images": 10742,
+        "boxes": 175040,
+        "class_counts": {
+          "light": 16198,
+          "sign": 20770,
+          "person": 50478,
+          "bike": 7237,
+          "car": 73623,
+          "motor": 1116,
+          "bus": 2245,
+          "other vehicle": 1373,
+          "truck": 829,
+          "hydrant": 1095,
+          "deer": 8,
+          "skateboard": 29,
+          "train": 5,
+          "dog": 4,
+          "stroller": 15,
+          "scooter": 15
+        },
+        "dimensions": {
+          "640x512": 10742
+        },
+        "crowd": 0,
+        "conversion": {
+          "images": 10742,
+          "invalid_boxes": 0,
+          "ignored_categories": 50939,
+          "names": [
+            "person",
+            "car"
+          ],
+          "category_mapping": {
+            "1": 0,
+            "3": 1
+          }
+        }
+      },
+      "images_thermal_val": {
+        "images": 1144,
+        "boxes": 16696,
+        "class_counts": {
+          "sign": 2472,
+          "car": 7133,
+          "person": 4470,
+          "light": 2005,
+          "stroller": 6,
+          "hydrant": 94,
+          "bike": 170,
+          "other vehicle": 63,
+          "bus": 179,
+          "truck": 46,
+          "motor": 55,
+          "skateboard": 3
+        },
+        "dimensions": {
+          "640x512": 1144
+        },
+        "crowd": 0,
+        "conversion": {
+          "images": 1144,
+          "invalid_boxes": 0,
+          "ignored_categories": 5093,
+          "names": [
+            "person",
+            "car"
+          ],
+          "category_mapping": {
+            "1": 0,
+            "3": 1
+          }
+        }
+      },
+      "video_rgb_test": {
+        "images": 3749,
+        "boxes": 84786,
+        "class_counts": {
+          "car": 30893,
+          "person": 11278,
+          "truck": 1499,
+          "sign": 17213,
+          "motor": 3573,
+          "light": 17818,
+          "dog": 17,
+          "hydrant": 402,
+          "bike": 446,
+          "other vehicle": 1647
+        },
+        "dimensions": {
+          "1224x1024": 2151,
+          "1024x768": 1598
+        },
+        "crowd": 0
+      },
+      "video_thermal_test": {
+        "images": 3749,
+        "boxes": 62317,
+        "class_counts": {
+          "car": 30517,
+          "person": 12323,
+          "light": 6758,
+          "sign": 5660,
+          "hydrant": 277,
+          "motor": 3314,
+          "dog": 25,
+          "bike": 113,
+          "other vehicle": 696,
+          "truck": 2634
+        },
+        "dimensions": {
+          "640x512": 3749
+        },
+        "crowd": 0
+      }
+    }
+  }
+}

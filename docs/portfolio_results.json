@@ -1,0 +1,327 @@
+{
+  "scope": "Personal-project development experiment: 512 training pairs, 96 validation pairs, 96 held-out official-test pairs; 5 epochs, size320, seed42. Not a full LLVIP benchmark; no claim of novel research or all-weather robustness.",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "numeric_policy": "PyTorch TF32 disabled; ORT CUDA use_tf32=0; TensorRT FP16",
+  "training": {
+    "ir": {
+      "output": "outputs\\portfolio-ir\\20261129-185506-47ba8d59",
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 19.18790317326784,
+          "box_loss": 1.8667858289554715,
+          "cls_loss": 1.5515012294054031,
+          "dfl_loss": 1.3786887545138597,
+          "seconds": 32.11566290000337,
+          "val_map50_95": 0.2811455401235098
+        },
+        {
+          "epoch": 2,
+          "loss": 16.137551307678223,
+          "box_loss": 1.7034517684951425,
+          "cls_loss": 1.032664071302861,
+          "dfl_loss": 1.29827197548002,
+          "seconds": 11.580823600001168,
+          "val_map50_95": 0.0005995467501564117
+        },
+        {
+          "epoch": 3,
+          "loss": 15.256573870778084,
+          "box_loss": 1.6140747852623463,
+          "cls_loss": 0.9398160628043115,
+          "dfl_loss": 1.2602526284754276,
+          "seconds": 11.511117100002593,
+          "val_map50_95": 0.2763051082115012
+        },
+        {
+          "epoch": 4,
+          "loss": 14.614625252783298,
+          "box_loss": 1.5464295633137226,
+          "cls_loss": 0.8838858441449702,
+          "dfl_loss": 1.223340917378664,
+          "seconds": 11.615339299998595,
+          "val_map50_95": 0.3645249385864153
+        },
+        {
+          "epoch": 5,
+          "loss": 14.154326111078262,
+          "box_loss": 1.489597073290497,
+          "cls_loss": 0.8451698035933077,
+          "dfl_loss": 1.2038146536797285,
+          "seconds": 11.321755299999495,
+          "val_map50_95": 0.38069351040731514
+        }
+      ],
+      "images": 512,
+      "parameters": 2604883
+    },
+    "rgbt": {
+      "output": "outputs\\portfolio-rgbt\\20261129-185641-a8714ce4",
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 19.468691281974316,
+          "box_loss": 1.8784164562821388,
+          "cls_loss": 1.5985045237466693,
+          "dfl_loss": 1.390251848846674,
+          "seconds": 34.729524000009405,
+          "val_map50_95": 0.3289119236288106
+        },
+        {
+          "epoch": 2,
+          "loss": 15.968653187155724,
+          "box_loss": 1.6707943603396416,
+          "cls_loss": 1.0335011198185384,
+          "dfl_loss": 1.2878678143024445,
+          "seconds": 31.087810999990324,
+          "val_map50_95": 0.3526770137056935
+        },
+        {
+          "epoch": 3,
+          "loss": 15.229983866214752,
+          "box_loss": 1.6095101656392217,
+          "cls_loss": 0.9466922399587929,
+          "dfl_loss": 1.251293574925512,
+          "seconds": 29.88961900000868,
+          "val_map50_95": 0.2674498925024303
+        },
+        {
+          "epoch": 4,
+          "loss": 14.61190364509821,
+          "box_loss": 1.5454128799028695,
+          "cls_loss": 0.8872087695635855,
+          "dfl_loss": 1.2203542664647102,
+          "seconds": 31.84576450000168,
+          "val_map50_95": 0.3669372810307431
+        },
+        {
+          "epoch": 5,
+          "loss": 14.156340554356575,
+          "box_loss": 1.50222834572196,
+          "cls_loss": 0.8344791186973453,
+          "dfl_loss": 1.2023776834830642,
+          "seconds": 31.320315799996024,
+          "val_map50_95": 0.43875302682011535
+        }
+      ],
+      "images": 512,
+      "parameters": 3995129
+    },
+    "flir": {
+      "output": "outputs\\portfolio-flir\\20261129-190038-5300e516",
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 25.56802210211754,
+          "box_loss": 2.727707085199654,
+          "cls_loss": 2.1874573044478893,
+          "dfl_loss": 1.4768411628901958,
+          "seconds": 25.77960730000632,
+          "val_map50_95": 0.059341429278988625
+        },
+        {
+          "epoch": 2,
+          "loss": 21.363220512866974,
+          "box_loss": 2.419819307513535,
+          "cls_loss": 1.567299752496183,
+          "dfl_loss": 1.3536860733292997,
+          "seconds": 6.993708900001366,
+          "val_map50_95": 0.05810901674747683
+        },
+        {
+          "epoch": 3,
+          "loss": 19.650337725877762,
+          "box_loss": 2.2477039638906717,
+          "cls_loss": 1.4029537122696638,
+          "dfl_loss": 1.2619267432019114,
+          "seconds": 7.141330700003891,
+          "val_map50_95": 0.08164285201550303
+        }
+      ],
+      "images": 512,
+      "parameters": 2605126
+    }
+  },
+  "test": {
+    "ir": {
+      "precision": 0.7343709103748972,
+      "recall": 0.5767441860465117,
+      "mAP50": 0.6515238689381604,
+      "mAP50_95": 0.31353400154154154,
+      "class_ids": [
+        0
+      ],
+      "class_ap": [
+        [
+          0.6515238689381604,
+          0.605589847812446,
+          0.5680556088967821,
+          0.4734867730906299,
+          0.391704790854127,
+          0.2512983454069289,
+          0.12237607904555838,
+          0.05423833462677397,
+          0.014591119219256453,
+          0.0024752475247524753
+        ]
+      ],
+      "images": 96,
+      "targets": 215,
+      "ap_confidence": 0.001,
+      "nms_iou": 0.7,
+      "precision_recall_operating_point": "Ultralytics mean-F1 optimum when matches exist",
+      "scope": "No COCO crowd/ignore annotations; YOLO-format box evaluation"
+    },
+    "rgbt": {
+      "precision": 0.7993810310849017,
+      "recall": 0.6671908038185442,
+      "mAP50": 0.7733025217397294,
+      "mAP50_95": 0.3658448763431203,
+      "class_ids": [
+        0
+      ],
+      "class_ap": [
+        [
+          0.7733025217397294,
+          0.7477539853988888,
+          0.6999905607035111,
+          0.543840690739888,
+          0.42892680043407266,
+          0.28654886330678697,
+          0.11624535919942329,
+          0.04615052777122257,
+          0.014039289121178493,
+          0.00165016501650165
+        ]
+      ],
+      "images": 96,
+      "targets": 215,
+      "ap_confidence": 0.001,
+      "nms_iou": 0.7,
+      "precision_recall_operating_point": "Ultralytics mean-F1 optimum when matches exist",
+      "scope": "No COCO crowd/ignore annotations; YOLO-format box evaluation"
+    },
+    "onnx": {
+      "precision": 0.7993809243585251,
+      "recall": 0.6671903595389769,
+      "mAP50": 0.7733025217397294,
+      "mAP50_95": 0.3658448763431203,
+      "class_ids": [
+        0
+      ],
+      "class_ap": [
+        [
+          0.7733025217397294,
+          0.7477539853988888,
+          0.6999905607035111,
+          0.543840690739888,
+          0.42892680043407266,
+          0.28654886330678697,
+          0.11624535919942329,
+          0.04615052777122257,
+          0.014039289121178493,
+          0.00165016501650165
+        ]
+      ],
+      "images": 96,
+      "targets": 215,
+      "ap_confidence": 0.001,
+      "nms_iou": 0.7,
+      "precision_recall_operating_point": "Ultralytics mean-F1 optimum when matches exist",
+      "scope": "No COCO crowd/ignore annotations; YOLO-format box evaluation"
+    },
+    "tensorrt": {
+      "precision": 0.798857772476554,
+      "recall": 0.6604651162790698,
+      "mAP50": 0.7715195764128967,
+      "mAP50_95": 0.363065238165584,
+      "class_ids": [
+        0
+      ],
+      "class_ap": [
+        [
+          0.7715195764128967,
+          0.7392314225564169,
+          0.6967723773312067,
+          0.5474695739010453,
+          0.4289813095038057,
+          0.2774593724955679,
+          0.10970947008652811,
+          0.04344869322604632,
+          0.014410421125824885,
+          0.00165016501650165
+        ]
+      ],
+      "images": 96,
+      "targets": 215,
+      "ap_confidence": 0.001,
+      "nms_iou": 0.7,
+      "precision_recall_operating_point": "Ultralytics mean-F1 optimum when matches exist",
+      "scope": "No COCO crowd/ignore annotations; YOLO-format box evaluation"
+    }
+  },
+  "backend_parity": {
+    "onnx": {
+      "max_abs_error": 0.001373291015625,
+      "passed": true
+    },
+    "tensorrt": {
+      "max_abs_error": 0.82196044921875,
+      "passed": true
+    }
+  },
+  "benchmarks": {
+    "rgbt": {
+      "backend": "pytorch",
+      "device": "cuda:0",
+      "batch": 1,
+      "imgsz": 320,
+      "channels": 6,
+      "warmup": 20,
+      "iterations": 100,
+      "mean_ms": 30.040829000499798,
+      "p50_ms": 28.07365000626305,
+      "p95_ms": 41.83029501073179,
+      "sequential_end_to_end_fps": 33.28802943431963,
+      "backend_roundtrip_mean_ms": 10.644254000653746,
+      "scope": "backend roundtrip includes host/device transfers; not GPU-kernel-only FPS",
+      "gpu_process_memory_bytes": null,
+      "memory_note": "Not inferred from PyTorch allocator counters"
+    },
+    "onnx": {
+      "backend": "onnx",
+      "device": "cuda:0",
+      "batch": 1,
+      "imgsz": 320,
+      "channels": 6,
+      "warmup": 20,
+      "iterations": 100,
+      "mean_ms": 26.632205999922007,
+      "p50_ms": 26.52325000235578,
+      "p95_ms": 28.588600004150067,
+      "sequential_end_to_end_fps": 37.54852301769251,
+      "backend_roundtrip_mean_ms": 8.190830999519676,
+      "scope": "backend roundtrip includes host/device transfers; not GPU-kernel-only FPS",
+      "gpu_process_memory_bytes": null,
+      "memory_note": "Not inferred from PyTorch allocator counters"
+    },
+    "tensorrt": {
+      "backend": "tensorrt",
+      "device": "cuda:0",
+      "batch": 1,
+      "imgsz": 320,
+      "channels": 6,
+      "warmup": 20,
+      "iterations": 100,
+      "mean_ms": 22.079830998991383,
+      "p50_ms": 21.965199994156137,
+      "p95_ms": 23.595940008817706,
+      "sequential_end_to_end_fps": 45.29020172508025,
+      "backend_roundtrip_mean_ms": 3.662822000333108,
+      "scope": "backend roundtrip includes host/device transfers; not GPU-kernel-only FPS",
+      "gpu_process_memory_bytes": null,
+      "memory_note": "Not inferred from PyTorch allocator counters"
+    }
+  },
+  "visualization": "outputs/portfolio/detections.jpg; first four test filenames; not selected by accuracy"
+}

@@ -1,0 +1,74 @@
+{
+  "scope": "random-weight synthetic functional validation, not trained accuracy or production throughput",
+  "input": {
+    "training": [
+      2,
+      6,
+      320,
+      320
+    ],
+    "deployment": [
+      1,
+      6,
+      320,
+      320
+    ]
+  },
+  "amp_backward": true,
+  "torch_peak_allocated_bytes_training": 139272192,
+  "ort_cuda_parity": true,
+  "trt_fp16_parity": true,
+  "benchmarks": {
+    "pytorch": {
+      "backend": "pytorch",
+      "device": "cuda:0",
+      "batch": 1,
+      "imgsz": 320,
+      "channels": 6,
+      "warmup": 50,
+      "iterations": 200,
+      "mean_ms": 12.952609000349184,
+      "p50_ms": 11.647550003544893,
+      "p95_ms": 18.601139995007532,
+      "sequential_end_to_end_fps": 77.20452304034201,
+      "backend_roundtrip_mean_ms": 10.338384499846143,
+      "scope": "backend roundtrip includes host/device transfers; not GPU-kernel-only FPS",
+      "gpu_process_memory_bytes": null,
+      "memory_note": "Not inferred from PyTorch allocator counters"
+    },
+    "onnx": {
+      "backend": "onnx",
+      "device": "cuda:0",
+      "batch": 1,
+      "imgsz": 320,
+      "channels": 6,
+      "warmup": 50,
+      "iterations": 200,
+      "mean_ms": 9.083544999593869,
+      "p50_ms": 9.076299997104798,
+      "p95_ms": 9.688520004419843,
+      "sequential_end_to_end_fps": 110.08917774334917,
+      "backend_roundtrip_mean_ms": 6.496934500246425,
+      "scope": "backend roundtrip includes host/device transfers; not GPU-kernel-only FPS",
+      "gpu_process_memory_bytes": null,
+      "memory_note": "Not inferred from PyTorch allocator counters"
+    },
+    "tensorrt": {
+      "backend": "tensorrt",
+      "device": "cuda:0",
+      "batch": 1,
+      "imgsz": 320,
+      "channels": 6,
+      "warmup": 50,
+      "iterations": 200,
+      "mean_ms": 5.295406000514049,
+      "p50_ms": 5.207650006923359,
+      "p95_ms": 5.76797501198598,
+      "sequential_end_to_end_fps": 188.8429328937055,
+      "backend_roundtrip_mean_ms": 2.7992565000022296,
+      "scope": "backend roundtrip includes host/device transfers; not GPU-kernel-only FPS",
+      "gpu_process_memory_bytes": null,
+      "memory_note": "Not inferred from PyTorch allocator counters"
+    }
+  }
+}

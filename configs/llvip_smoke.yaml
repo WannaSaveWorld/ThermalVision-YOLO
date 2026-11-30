@@ -1,0 +1,11 @@
+images: data/prepared/LLVIP/visible/images/train
+names: [person]
+fusion: adaptive
+imgsz: 320
+epochs: 1
+batch: 2
+limit: 64
+seed: 42
+amp: true
+device: cuda:0
+output: outputs/runs

@@ -1,0 +1,15 @@
+images: data/prepared/FLIR_thermal_person_car/images/train
+val_images: data/prepared/FLIR_thermal_person_car/images/val
+names: [person, car]
+fusion: single
+weights: .cache/weights/yolo11n.pt
+imgsz: 416
+epochs: 20
+batch: 8
+limit: null
+allow_long_training: true
+lr: 0.0003
+seed: 42
+amp: true
+device: cuda:0
+output: outputs/optimized-flir

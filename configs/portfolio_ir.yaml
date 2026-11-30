@@ -1,0 +1,14 @@
+images: data/prepared/LLVIP_portfolio/infrared/images/train
+val_images: data/prepared/LLVIP_portfolio/infrared/images/val
+names: [person]
+fusion: single
+weights: .cache/weights/yolo11n.pt
+imgsz: 320
+epochs: 5
+batch: 4
+limit: 512
+allow_long_training: true
+seed: 42
+amp: true
+device: cuda:0
+output: outputs/portfolio-ir

@@ -1,0 +1,14 @@
+images: data/prepared/FLIR_portfolio/images/train
+val_images: data/prepared/FLIR_portfolio/images/val
+names: [person, car]
+fusion: single
+weights: .cache/weights/yolo11n.pt
+imgsz: 320
+epochs: 3
+batch: 4
+limit: 512
+allow_long_training: true
+seed: 42
+amp: true
+device: cuda:0
+output: outputs/portfolio-flir

@@ -1,0 +1,15 @@
+images: data/prepared/LLVIP/visible/images/train
+val_images: data/prepared/LLVIP/visible/images/val
+names: [person]
+fusion: adaptive
+weights: .cache/weights/yolo11n.pt
+imgsz: 416
+epochs: 15
+batch: 4
+limit: null
+allow_long_training: true
+lr: 0.0003
+seed: 42
+amp: true
+device: cuda:0
+output: outputs/optimized-rgbt

@@ -1,0 +1,70 @@
+{
+  "scope": "synthetic execution test, not detection accuracy",
+  "runs": {
+    "single": {
+      "output": "D:\\ThermalVision-YOLO\\outputs\\synthetic-smoke\\single\\20261129-143914-b53ef0a8",
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 9.180685043334961,
+          "box_loss": 2.1403017044067383,
+          "cls_loss": 1.1803194284439087,
+          "dfl_loss": 1.2697211503982544,
+          "seconds": 17.57571000000462
+        }
+      ],
+      "images": 4,
+      "parameters": 2604883,
+      "onnx_cpu_parity": true
+    },
+    "concat": {
+      "output": "D:\\ThermalVision-YOLO\\outputs\\synthetic-smoke\\concat\\20261129-143933-dbc8a130",
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 10.183563709259033,
+          "box_loss": 2.3677971363067627,
+          "cls_loss": 1.3095372915267944,
+          "dfl_loss": 1.4144474864006042,
+          "seconds": 0.15484099999594036
+        }
+      ],
+      "images": 4,
+      "parameters": 4152627,
+      "onnx_cpu_parity": true
+    },
+    "adaptive": {
+      "output": "D:\\ThermalVision-YOLO\\outputs\\synthetic-smoke\\adaptive\\20261129-143934-f15ddf1b",
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 8.575436353683472,
+          "box_loss": 1.9842590689659119,
+          "cls_loss": 1.1280866265296936,
+          "dfl_loss": 1.175372302532196,
+          "seconds": 0.12655970000196248
+        }
+      ],
+      "images": 4,
+      "parameters": 3980281,
+      "onnx_cpu_parity": true,
+      "benchmark": {
+        "backend": "onnx",
+        "device": "cpu",
+        "batch": 1,
+        "imgsz": 64,
+        "channels": 6,
+        "warmup": 2,
+        "iterations": 3,
+        "mean_ms": 1.2978333349262055,
+        "p50_ms": 1.251499998033978,
+        "p95_ms": 1.4163800093228929,
+        "sequential_end_to_end_fps": 770.5149598864787,
+        "backend_roundtrip_mean_ms": 1.050066663689601,
+        "scope": "backend roundtrip includes host/device transfers; not GPU-kernel-only FPS",
+        "gpu_process_memory_bytes": null,
+        "memory_note": "Not inferred from PyTorch allocator counters"
+      }
+    }
+  }
+}

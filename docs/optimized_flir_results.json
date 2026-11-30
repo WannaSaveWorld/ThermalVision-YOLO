@@ -1,0 +1,52 @@
+{
+  "scope": "Optimized thermal person/car model: 10,742 train / 1,144 validation images, 20 epochs, 416 input. All 3,749 official thermal video-test frames; adjacent video frames are correlated. No COCO crowd/ignore handling.",
+  "test": {
+    "precision": 0.7730329488323845,
+    "recall": 0.4943315365033434,
+    "mAP50": 0.5619275207438467,
+    "mAP50_95": 0.30455621234068964,
+    "class_ids": [
+      0,
+      1
+    ],
+    "class_ap": [
+      [
+        0.5709616662638007,
+        0.5329603982692188,
+        0.4850003261775106,
+        0.41821868159602604,
+        0.3400657101459086,
+        0.2511504934543719,
+        0.15998929517574798,
+        0.08012393531418534,
+        0.026013322664530752,
+        0.005500550055005501
+      ],
+      [
+        0.5528933752238926,
+        0.5127488875383597,
+        0.4708671626024434,
+        0.4244564327386451,
+        0.3742391099715882,
+        0.3210669504701314,
+        0.25502452713991774,
+        0.1821593379387292,
+        0.10142571076696297,
+        0.026258373306815755
+      ]
+    ],
+    "images": 3749,
+    "targets": 42840,
+    "ap_confidence": 0.001,
+    "nms_iou": 0.7,
+    "precision_recall_operating_point": "Ultralytics mean-F1 optimum when matches exist",
+    "scope": "No COCO crowd/ignore annotations; YOLO-format box evaluation"
+  },
+  "tracking": {
+    "frames": 60,
+    "tracks_rows": 926,
+    "output": "D:\\ThermalVision-YOLO\\outputs\\optimized\\evaluation\\flir_tracked.mp4",
+    "scope": "functional tracking; no trajectory-ground-truth metrics",
+    "note": "Ordered sampled dataset frames played at illustrative 5 FPS; not native-rate continuous video, tracking accuracy, or model throughput."
+  }
+}

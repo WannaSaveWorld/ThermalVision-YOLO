@@ -1,0 +1,15 @@
+{
+  "input_size": 416,
+  "checkpoints": {
+    "flir": {
+      "path": "D:\\ThermalVision-YOLO\\outputs\\optimized-flir\\20261129-194608-2d68adfc\\best.pt",
+      "sha256": "e7c76232c85d2784e0bc4841fcb1273535ba0084ac5d9f0482fc482d96079b9e"
+    },
+    "rgbt": {
+      "path": "D:\\ThermalVision-YOLO\\outputs\\optimized-rgbt\\20261130-004641-aa34e708\\best.pt",
+      "sha256": "1d9696caaa4ddb46d2ed941b3bfadd2d6c2f4dc9ce796adc07ba0570b2a8018b"
+    }
+  },
+  "llvip_test": "D:\\ThermalVision-YOLO\\data\\prepared\\LLVIP\\visible\\images\\test",
+  "flir_test": "D:\\ThermalVision-YOLO\\data\\raw\\FLIR_ADAS_v2\\video_thermal_test"
+}

@@ -1,0 +1,8 @@
+name: thermal_yolo
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+# Install torch/torchvision from the official cu128 wheel index first.
+# Then: python -m pip install -e ".[dev,deploy]" lap tensorrt-cu12==10.16.1.11

@@ -1,0 +1,47 @@
+{
+  "scope": "synthetic functional and backend-parity validation; no real dataset accuracy claim",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "runs": {
+    "single": {
+      "onnx_cuda_parity": true,
+      "tensorrt_fp16_parity": true,
+      "raw_output_max_abs_error_ort": 6.103515625e-05,
+      "raw_output_max_abs_error_trt": 0.2713165283203125,
+      "ort_providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "video": {
+        "frames": 5,
+        "tracks_rows": 0,
+        "output": "D:\\ThermalVision-YOLO\\outputs\\synthetic-smoke\\single\\20261129-123348\\tracked.mp4",
+        "scope": "functional tracking; no trajectory-ground-truth metrics"
+      },
+      "evaluation": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50_95": 0.0,
+        "class_ids": [
+          0.0
+        ],
+        "images": 2,
+        "targets": 2,
+        "ap_confidence": 0.001,
+        "nms_iou": 0.7,
+        "precision_recall_operating_point": "Ultralytics mean-F1 optimum when matches exist",
+        "scope": "No COCO crowd/ignore annotations; YOLO-format box evaluation"
+      }
+    },
+    "adaptive": {
+      "onnx_cuda_parity": true,
+      "tensorrt_fp16_parity": true,
+      "raw_output_max_abs_error_ort": 6.103515625e-05,
+      "raw_output_max_abs_error_trt": 0.166259765625,
+      "ort_providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ]
+    }
+  }
+}
